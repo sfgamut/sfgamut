@@ -13,15 +13,15 @@ Soy **Samuel Fonseca**, en Bogotá. Construyo sistemas donde la IA propone y alg
 ### Ahora mismo
 
 <!-- ACTIVIDAD:INICIO -->
-**125 commits en 5 proyectos** en los últimos 30 días.
+**130 commits en 5 proyectos** en los últimos 30 días.
 
 | Proyecto | Commits | Último |
 |---|---:|---|
 | SATOR · todo lo medible | ▰▰▰▰▰▰▰▰▰▰ 95 | 2026-12-10 |
 | REFRA · identidad visual | ▰▰ 17 | 2026-11-18 |
 | DENDRA · espectros a estructuras | ▰ 7 | 2026-12-10 |
+| DEDALUS | ▰ 6 | 2026-11-14 |
 | HDEF · laboratorio de defensa | ▰ 5 | 2026-11-13 |
-| HTER · seguridad con agentes | ▰ 1 | 2026-11-11 |
 
 <sub>Actualizado solo el 2026-12-11. Incluye repos privados: se ve cuánto, no qué.</sub>
 <!-- ACTIVIDAD:FIN -->
