@@ -1,8 +1,9 @@
-<img src="assets/banner.png" alt="Samuel Fonseca, Bogotá" width="100%">
+<img src="assets/banner.gif" alt="Una pieza de la tejedora TRAMA girando en ASCII junto a una terminal con logs de mis proyectos" width="100%">
+
+<h3 align="center">Samuel Fonseca · Bogotá</h3>
 
 <p align="center">
-  <a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><b>DEDALUS</b></a> ·
-  <a href="https://github.com/sfgamut/allocation-frontier"><b>allocation-frontier</b></a> ·
+  2.º puesto en la hackatón DefAcc 2026 con <a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><b>DEDALUS</b></a> ·
   <a href="#proyectos"><b>Proyectos</b></a> ·
   <a href="#la-red"><b>Mapa</b></a> ·
   <a href="#ahora-mismo"><b>Actividad</b></a>
