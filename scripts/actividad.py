@@ -100,6 +100,15 @@ def reescribir(readme: str, contenido: str) -> str:
     return patron.sub(lambda _: f"{INICIO}\n{contenido}\n{FIN}", readme)
 
 
+BANNERS = ["ojo", "choque", "impacto"]
+
+
+def rotar_banner(readme: str, hoy: dt.date) -> str:
+    """Cada día una escena distinta de SATOR en el banner."""
+    v = BANNERS[hoy.toordinal() % len(BANNERS)]
+    return re.sub(r"assets/banner-[a-z]+\.gif", f"assets/banner-{v}.gif", readme)
+
+
 def main() -> int:
     cfg = json.loads((RAIZ / "scripts" / "actividad.json").read_text(encoding="utf-8"))
     token = os.environ.get("PROFILE_TOKEN") or os.environ.get("GITHUB_TOKEN")
@@ -114,7 +123,8 @@ def main() -> int:
     (RAIZ / "assets").mkdir(exist_ok=True)
     (RAIZ / "assets" / "actividad.svg").write_text(svg(filas, cfg["dias"], ahora.date()), encoding="utf-8")
     readme = RAIZ / "README.md"
-    readme.write_text(reescribir(readme.read_text(encoding="utf-8"), bloque(filas, cfg["dias"], ahora.date())), encoding="utf-8")
+    texto = reescribir(readme.read_text(encoding="utf-8"), bloque(filas, cfg["dias"], ahora.date()))
+    readme.write_text(rotar_banner(texto, ahora.date()), encoding="utf-8")
     print(f"{len(filas)} proyectos con actividad")
     return 0
 

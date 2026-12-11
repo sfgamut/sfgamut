@@ -1,4 +1,4 @@
-<img src="assets/banner.gif" alt="Una pieza de la tejedora TRAMA girando en ASCII junto a una terminal con logs de mis proyectos" width="100%">
+<img src="assets/banner-ojo.gif" alt="Escenas reales de mis proyectos: SATOR, la máquina tejedora de TRAMA y el panel de DEDALUS" width="100%">
 
 <h3 align="center">Samuel Fonseca · Bogotá</h3>
 
@@ -11,26 +11,35 @@
 
 ## Proyectos
 
+### Seguridad
+
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><img src="assets/c-dedalus.png" alt="DEDALUS"></a></td>
+<td width="50%"><img src="assets/c-hter.png" alt="HTER"></td>
+</tr>
+</table>
+
+### Ciencia y datos
+
+<table>
+<tr>
 <td width="50%"><img src="assets/c-sator.png" alt="SATOR"></td>
+<td width="50%"><a href="https://github.com/sfgamut/allocation-frontier"><img src="assets/c-allocation.png" alt="allocation-frontier"></a></td>
 </tr>
 <tr>
-<td><img src="assets/c-hter.png" alt="HTER"></td>
-<td><a href="https://github.com/sfgamut/allocation-frontier"><img src="assets/c-allocation.png" alt="allocation-frontier"></a></td>
-</tr>
-<tr>
-<td><img src="assets/c-refra.png" alt="REFRA"></td>
 <td><img src="assets/c-dendra.png" alt="DENDRA"></td>
-</tr>
-<tr>
-<td><img src="assets/c-clip.png" alt="ClipAuraFarm"></td>
-<td><img src="assets/c-trama.png" alt="TRAMA"></td>
-</tr>
-<tr>
 <td><img src="assets/c-canas.png" alt="CANAS"></td>
-<td><img src="assets/c-parque.png" alt="Parque Vertical"></td>
+</tr>
+</table>
+
+### Ingeniería y producto
+
+<table>
+<tr>
+<td width="33%"><img src="assets/c-trama.png" alt="TRAMA"></td>
+<td width="33%"><img src="assets/c-refra.png" alt="REFRA"></td>
+<td width="33%"><img src="assets/c-clip.png" alt="ClipAuraFarm"></td>
 </tr>
 </table>
 
