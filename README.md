@@ -1,19 +1,12 @@
-<img src="assets/banner.png" alt="Samuel Fonseca. La IA propone, algo verificable decide." width="100%">
+<img src="assets/banner.png" alt="Samuel Fonseca, Bogotá" width="100%">
 
 <p align="center">
   <a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><b>DEDALUS</b></a> ·
   <a href="https://github.com/sfgamut/allocation-frontier"><b>allocation-frontier</b></a> ·
-  <a href="#la-red"><b>Mapa de proyectos</b></a> ·
+  <a href="#proyectos"><b>Proyectos</b></a> ·
+  <a href="#la-red"><b>Mapa</b></a> ·
   <a href="#ahora-mismo"><b>Actividad</b></a>
 </p>
-
-## Lo que pienso
-
-**Un agente de IA con una cuenta válida es el nuevo empleado malicioso.** No hace falta que rompa nada: le basta con pedir. Por eso DEDALUS no bloquea: siembra cebos que solo un atacante tocaría y, cuando muerde, lo desvía a un laberinto que cuesta 0 tokens.
-
-**Si no se puede medir, no pasó.** Cada proyecto mío tiene una cifra que lo puede desmentir: cebos mordidos, puntaje de Brier contra el mercado, fotos fieles sobre generadas, selectividad sobre daño.
-
-**El modelo propone; el código decide.** Los modelos son reemplazables y se equivocan. Lo que los rodea (esquemas, aprobación humana, verificación sin IA y registro que no se borra) es lo que vuelve útil el sistema.
 
 ## Proyectos
 
@@ -29,6 +22,14 @@
 <tr>
 <td><img src="assets/c-refra.png" alt="REFRA"></td>
 <td><img src="assets/c-dendra.png" alt="DENDRA"></td>
+</tr>
+<tr>
+<td><img src="assets/c-clip.png" alt="ClipAuraFarm"></td>
+<td><img src="assets/c-trama.png" alt="TRAMA"></td>
+</tr>
+<tr>
+<td><img src="assets/c-canas.png" alt="CANAS"></td>
+<td><img src="assets/c-parque.png" alt="Parque Vertical"></td>
 </tr>
 </table>
 
