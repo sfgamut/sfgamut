@@ -54,14 +54,20 @@ def contar(repo: str, autor: str, desde: dt.datetime, token: str | None) -> tupl
         pagina += 1
 
 
-def bloque(filas: list[tuple[str, int, str]], dias: int, hoy: dt.date) -> str:
-    if not filas:
-        return f"_Sin commits en los últimos {dias} días. Actualizado {hoy.isoformat()}._"
+TEXTOS = {
+    "es": ("commits en {p} proyectos en los últimos {d} días",
+           "Se actualiza solo cada mañana e incluye repos privados: se ve cuánto, no qué."),
+    "en": ("commits across {p} projects in the last {d} days",
+           "Updated every morning, private repos included: it shows how much, not what."),
+}
+
+
+def bloque(filas: list[tuple[str, int, str]], dias: int, hoy: dt.date, lang: str = "es") -> str:
+    alt, nota = TEXTOS[lang]
     total = sum(n for _, n, _ in filas)
     return (
-        f'<img src="assets/actividad.svg" width="100%" alt="{total} commits en {len(filas)} proyectos '
-        f'en los últimos {dias} días">\n\n'
-        f"<sub>Se actualiza solo cada mañana e incluye repos privados: se ve cuánto, no qué.</sub>"
+        f'<img src="assets/actividad.svg" width="100%" alt="{total} {alt.format(p=len(filas), d=dias)}">\n\n'
+        f"<sub>{nota}</sub>"
     )
 
 
@@ -74,8 +80,8 @@ def svg(filas: list[tuple[str, int, str]], dias: int, hoy: dt.date) -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" width="800" height="{alto}" viewBox="0 0 800 {alto}">',
         '<style>text{font-family:-apple-system,Segoe UI,Inter,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}</style>',
         f'<rect width="800" height="{alto}" rx="14" fill="#161b22" stroke="#30363d"/>',
-        f'<text x="28" y="44" fill="#f0f6fc" font-size="22" font-weight="700">{total} commits en {len(filas)} proyectos</text>',
-        f'<text x="772" y="44" fill="#8b949e" font-size="14" text-anchor="end" class="m">últimos {dias} días · {hoy.isoformat()}</text>',
+        f'<text x="28" y="44" fill="#f0f6fc" font-size="22" font-weight="700">{total} commits · {len(filas)} projects</text>',
+        f'<text x="772" y="44" fill="#8b949e" font-size="14" text-anchor="end" class="m">last {dias} days · {hoy.isoformat()}</text>',
     ]
     colores = ["#58a6ff", "#ffb040", "#f05a82", "#7ed660", "#be8cff", "#5ad2be"]
     for i, (nombre, n, fecha) in enumerate(filas):
@@ -88,7 +94,7 @@ def svg(filas: list[tuple[str, int, str]], dias: int, hoy: dt.date) -> str:
             f'<text x="{320 + ancho + 10}" y="{y + 20}" fill="{c}" font-size="15" class="m">{n}</text>',
         ]
     if not filas:
-        p.append('<text x="28" y="104" fill="#8b949e" font-size="16">Sin commits en este periodo.</text>')
+        p.append('<text x="28" y="104" fill="#8b949e" font-size="16">No commits in this period.</text>')
     p.append("</svg>")
     return "\n".join(p)
 
@@ -122,9 +128,10 @@ def main() -> int:
     filas.sort(key=lambda f: f[1], reverse=True)
     (RAIZ / "assets").mkdir(exist_ok=True)
     (RAIZ / "assets" / "actividad.svg").write_text(svg(filas, cfg["dias"], ahora.date()), encoding="utf-8")
-    readme = RAIZ / "README.md"
-    texto = reescribir(readme.read_text(encoding="utf-8"), bloque(filas, cfg["dias"], ahora.date()))
-    readme.write_text(rotar_banner(texto, ahora.date()), encoding="utf-8")
+    for nombre, lang in (("README.md", "en"), ("README.es.md", "es")):
+        readme = RAIZ / nombre
+        texto = reescribir(readme.read_text(encoding="utf-8"), bloque(filas, cfg["dias"], ahora.date(), lang))
+        readme.write_text(rotar_banner(texto, ahora.date()), encoding="utf-8")
     print(f"{len(filas)} proyectos con actividad")
     return 0
 

@@ -1,67 +1,71 @@
-<img src="assets/banner-ojo.gif" alt="Escenas reales de mis proyectos: SATOR, la máquina tejedora de TRAMA y el panel de DEDALUS" width="100%">
+<img src="assets/banner-ojo.gif" alt="Real scenes from my projects: SATOR, the TRAMA knitting machine and the DEDALUS panel" width="100%">
 
-<h3 align="center">Samuel Fonseca · Bogotá</h3>
+<h3 align="center">Samuel Fonseca · Bogotá, Colombia</h3>
+
+<p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
 
 <p align="center">
-  2.º puesto en la hackatón DefAcc 2026 con <a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><b>DEDALUS</b></a> ·
-  <a href="#proyectos"><b>Proyectos</b></a> ·
-  <a href="#la-red"><b>Mapa</b></a> ·
-  <a href="#ahora-mismo"><b>Actividad</b></a>
+  2nd place at the DefAcc 2026 AI Safety hackathon with <a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><b>DEDALUS</b></a> ·
+  <a href="#projects"><b>Projects</b></a> ·
+  <a href="#the-map"><b>Map</b></a> ·
+  <a href="#right-now"><b>Activity</b></a>
 </p>
 
-## Proyectos
+I build tools that measure things and then act on what they measure: defenses that catch AI agents abusing a valid account, an app that forecasts the sky and the markets with real data, a knitting machine designed from CAD up, and research on molecules and materials. Most of it lives in private repos; this page shows what each one does.
 
-### Seguridad
+## Projects
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><img src="assets/c-dedalus.png" alt="DEDALUS"></a></td>
-<td width="50%"><img src="assets/c-hter.png" alt="HTER"></td>
-</tr>
-</table>
-
-### Ciencia y datos
+### Security
 
 <table>
 <tr>
-<td width="50%"><img src="assets/c-sator.png" alt="SATOR"></td>
-<td width="50%"><a href="https://github.com/sfgamut/allocation-frontier"><img src="assets/c-allocation.png" alt="allocation-frontier"></a></td>
-</tr>
-<tr>
-<td><img src="assets/c-dendra.png" alt="DENDRA"></td>
-<td><img src="assets/c-canas.png" alt="CANAS"></td>
+<td width="50%"><a href="https://github.com/AISAFETY-HACKATON-DEDALO/DEDALUS"><img src="assets/en-dedalus.png" alt="DEDALUS"></a></td>
+<td width="50%"><img src="assets/en-hter.png" alt="HTER"></td>
 </tr>
 </table>
 
-### Ingeniería y producto
+### Science & data
 
 <table>
 <tr>
-<td width="33%"><img src="assets/c-trama.png" alt="TRAMA"></td>
-<td width="33%"><img src="assets/c-refra.png" alt="REFRA"></td>
-<td width="33%"><img src="assets/c-clip.png" alt="ClipAuraFarm"></td>
+<td width="50%"><img src="assets/en-sator.png" alt="SATOR"></td>
+<td width="50%"><a href="https://github.com/sfgamut/allocation-frontier"><img src="assets/en-allocation.png" alt="allocation-frontier"></a></td>
+</tr>
+<tr>
+<td><img src="assets/en-dendra.png" alt="DENDRA"></td>
+<td><img src="assets/en-canas.png" alt="CANAS"></td>
 </tr>
 </table>
 
-<sub>DEDALUS y allocation-frontier son públicos. El resto es privado: aquí se muestra qué hace, no su código.</sub>
+### Engineering & product
 
-## La red
+<table>
+<tr>
+<td width="33%"><img src="assets/en-trama.png" alt="TRAMA"></td>
+<td width="33%"><img src="assets/en-refra.png" alt="REFRA"></td>
+<td width="33%"><img src="assets/en-clip.png" alt="ClipAuraFarm"></td>
+</tr>
+</table>
 
-<img src="assets/red.png" alt="Mapa de doce proyectos agrupados en seguridad, IA verificable, ciencia y datos, y creación" width="100%">
+<sub>DEDALUS and allocation-frontier are public. The rest are private: shown here is what they do, not their code.</sub>
 
-## Ahora mismo
+## The map
+
+<img src="assets/red-en.png" alt="Map of my projects grouped into security, verifiable AI, science and data, and making" width="100%">
+
+## Right now
 
 <!-- ACTIVIDAD:INICIO -->
-<img src="assets/actividad.svg" width="100%" alt="130 commits en 5 proyectos en los últimos 30 días">
+<img src="assets/actividad.svg" width="100%" alt="124 commits across 4 projects in the last 30 days">
 
-<sub>Se actualiza solo cada mañana e incluye repos privados: se ve cuánto, no qué.</sub>
+<sub>Updated every morning, private repos included: it shows how much, not what.</sub>
 <!-- ACTIVIDAD:FIN -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sfgamut/sfgamut/output/serpiente-oscura.svg">
-  <img alt="Serpiente comiéndose mis contribuciones" src="https://raw.githubusercontent.com/sfgamut/sfgamut/output/serpiente.svg" width="100%">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/sfgamut/sfgamut/output/serpiente.svg" width="100%">
 </picture>
 
 ---
 
-<p align="center"><sub>Python · Pydantic · ffmpeg · Whisper · Oracle Autonomous DB · JavaScript · Unreal Engine 5 · Groq · Claude · Gemini</sub></p>
+<p align="center"><sub>Python · Pydantic · pytest · ffmpeg · Whisper · Oracle Autonomous DB · JavaScript · CAD (OpenCascade) · Groq · Claude · Gemini</sub></p>

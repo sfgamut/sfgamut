@@ -2,7 +2,7 @@ name: Serpiente de contribuciones
 
 on:
   schedule:
-    - cron: "0 12 * * *"
+    - cron: "43 11 * * *"
   workflow_dispatch:
 
 permissions:
