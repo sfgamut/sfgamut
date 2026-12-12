@@ -56,7 +56,7 @@ I build tools that measure things and then act on what they measure: defenses th
 ## Right now
 
 <!-- ACTIVIDAD:INICIO -->
-<img src="assets/actividad.svg" width="100%" alt="124 commits across 4 projects in the last 30 days">
+<img src="assets/actividad.svg" width="100%" alt="130 commits across 5 projects in the last 30 days">
 
 <sub>Updated every morning, private repos included: it shows how much, not what.</sub>
 <!-- ACTIVIDAD:FIN -->
