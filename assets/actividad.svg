@@ -1,12 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="178" viewBox="0 0 800 178">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="222" viewBox="0 0 800 222">
 <style>text{font-family:-apple-system,Segoe UI,Inter,sans-serif}.m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}</style>
-<rect width="800" height="178" rx="14" fill="#161b22" stroke="#30363d"/>
-<text x="28" y="44" fill="#f0f6fc" font-size="22" font-weight="700">14 commits · 2 projects</text>
-<text x="772" y="44" fill="#8b949e" font-size="14" text-anchor="end" class="m">last 30 days · 2026-12-20</text>
+<rect width="800" height="222" rx="14" fill="#161b22" stroke="#30363d"/>
+<text x="28" y="44" fill="#f0f6fc" font-size="22" font-weight="700">17 commits · 3 projects</text>
+<text x="772" y="44" fill="#8b949e" font-size="14" text-anchor="end" class="m">last 30 days · 2026-12-21</text>
 <text x="28" y="100" fill="#c9d1d9" font-size="16">SATOR · todo lo medible</text>
 <rect x="320" y="86" width="400" height="18" rx="9" fill="#58a6ff"/>
-<text x="730" y="100" fill="#58a6ff" font-size="15" class="m">7</text>
+<text x="730" y="100" fill="#58a6ff" font-size="15" class="m">10</text>
 <text x="28" y="144" fill="#c9d1d9" font-size="16">DENDRA · espectros a estructuras</text>
-<rect x="320" y="130" width="400" height="18" rx="9" fill="#ffb040"/>
-<text x="730" y="144" fill="#ffb040" font-size="15" class="m">7</text>
+<rect x="320" y="130" width="200" height="18" rx="9" fill="#ffb040"/>
+<text x="530" y="144" fill="#ffb040" font-size="15" class="m">5</text>
+<text x="28" y="188" fill="#c9d1d9" font-size="16">HTER · seguridad con agentes</text>
+<rect x="320" y="174" width="80" height="18" rx="9" fill="#f05a82"/>
+<text x="410" y="188" fill="#f05a82" font-size="15" class="m">2</text>
 </svg>
