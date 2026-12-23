@@ -1,4 +1,4 @@
-<img src="assets/banner-choque.gif" alt="Real scenes from my projects: SATOR, the TRAMA knitting machine and the DEDALUS panel" width="100%">
+<img src="assets/banner-impacto.gif" alt="Real scenes from my projects: SATOR, the TRAMA knitting machine and the DEDALUS panel" width="100%">
 
 <h3 align="center">Samuel Fonseca · Bogotá, Colombia</h3>
 
