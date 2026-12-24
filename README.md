@@ -1,4 +1,4 @@
-<img src="assets/banner-impacto.gif" alt="Real scenes from my projects: SATOR, the TRAMA knitting machine and the DEDALUS panel" width="100%">
+<img src="assets/banner-ojo.gif" alt="Real scenes from my projects: SATOR, the TRAMA knitting machine and the DEDALUS panel" width="100%">
 
 <h3 align="center">Samuel Fonseca · Bogotá, Colombia</h3>
 
@@ -56,7 +56,7 @@ I build tools that measure things and then act on what they measure: defenses th
 ## Right now
 
 <!-- ACTIVIDAD:INICIO -->
-<img src="assets/actividad.svg" width="100%" alt="19 commits across 3 projects in the last 30 days">
+<img src="assets/actividad.svg" width="100%" alt="50 commits across 3 projects in the last 30 days">
 
 <sub>Updated every morning, private repos included: it shows how much, not what.</sub>
 <!-- ACTIVIDAD:FIN -->
