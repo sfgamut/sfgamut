@@ -1,4 +1,4 @@
-<img src="assets/banner-ojo.gif" alt="Escenas reales de mis proyectos: SATOR, la máquina tejedora de TRAMA y el panel de DEDALUS" width="100%">
+<img src="assets/banner-choque.gif" alt="Escenas reales de mis proyectos: SATOR, la máquina tejedora de TRAMA y el panel de DEDALUS" width="100%">
 
 <h3 align="center">Samuel Fonseca · Bogotá</h3>
 
