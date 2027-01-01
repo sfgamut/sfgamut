@@ -28,7 +28,7 @@ I build tools that measure things and then act on what they measure: defenses th
 
 <table>
 <tr>
-<td width="50%"><img src="assets/en-sator.png" alt="SATOR"></td>
+<td width="50%"><a href="https://satorplan.org"><img src="assets/en-sator.png" alt="SATOR, live at satorplan.org"></a></td>
 <td width="50%"><a href="https://github.com/sfgamut/allocation-frontier"><img src="assets/en-allocation.png" alt="allocation-frontier"></a></td>
 </tr>
 <tr>
@@ -56,7 +56,7 @@ I build tools that measure things and then act on what they measure: defenses th
 </tr>
 </table>
 
-<sub>DEDALUS and allocation-frontier are public. The rest are private: shown here is what they do, not their code.</sub>
+<sub>DEDALUS and allocation-frontier are public, and SATOR is live at [satorplan.org](https://satorplan.org). The rest are private: shown here is what they do, not their code.</sub>
 
 ## The map
 

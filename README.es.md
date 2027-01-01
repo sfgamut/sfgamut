@@ -26,7 +26,7 @@
 
 <table>
 <tr>
-<td width="50%"><img src="assets/c-sator.png" alt="SATOR"></td>
+<td width="50%"><a href="https://satorplan.org"><img src="assets/c-sator.png" alt="SATOR, en vivo en satorplan.org"></a></td>
 <td width="50%"><a href="https://github.com/sfgamut/allocation-frontier"><img src="assets/c-allocation.png" alt="allocation-frontier"></a></td>
 </tr>
 <tr>
@@ -54,7 +54,7 @@
 </tr>
 </table>
 
-<sub>DEDALUS y allocation-frontier son públicos. El resto es privado: aquí se muestra qué hace, no su código.</sub>
+<sub>DEDALUS y allocation-frontier son públicos, y SATOR está en vivo en [satorplan.org](https://satorplan.org). El resto es privado: aquí se muestra qué hace, no su código.</sub>
 
 ## La red
 
