@@ -1,4 +1,4 @@
-<img src="assets/banner-soev.gif" alt="Real scenes from my projects: the TRAM v5 knitting machine rendered from its CAD, SATOR live, T-Generator gameplay, HTER terminals, DEDALUS, ANICLO, TACTO and SOEV" width="100%">
+<img src="assets/banner-soev.gif" alt="Real scenes from my projects: the TRAM v5 knitting machine rendered from its CAD, SATOR live, T-Generator gameplay, ANICLO sets, fur and fabrics, HTER terminals, DEDALUS, TACTO and SOEV" width="100%">
 
 <h3 align="center">Samuel Fonseca · Bogotá, Colombia</h3>
 
