@@ -47,6 +47,15 @@ I build tools that measure things and then act on what they measure: defenses th
 </tr>
 </table>
 
+### Animation & apps
+
+<table>
+<tr>
+<td width="50%"><img src="assets/en-aniclo.png" alt="ANICLO"></td>
+<td width="50%"><img src="assets/en-tacto.png" alt="TACTO"></td>
+</tr>
+</table>
+
 <sub>DEDALUS and allocation-frontier are public. The rest are private: shown here is what they do, not their code.</sub>
 
 ## The map

@@ -45,6 +45,15 @@
 </tr>
 </table>
 
+### Animación y apps
+
+<table>
+<tr>
+<td width="50%"><img src="assets/c-aniclo.png" alt="ANICLO"></td>
+<td width="50%"><img src="assets/c-tacto.png" alt="TACTO"></td>
+</tr>
+</table>
+
 <sub>DEDALUS y allocation-frontier son públicos. El resto es privado: aquí se muestra qué hace, no su código.</sub>
 
 ## La red
