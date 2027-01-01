@@ -45,12 +45,16 @@
 </tr>
 </table>
 
-### Animación y apps
+### Animación, juegos y apps
 
 <table>
 <tr>
 <td width="50%"><img src="assets/c-aniclo.png" alt="ANICLO"></td>
-<td width="50%"><img src="assets/c-tacto.png" alt="TACTO"></td>
+<td width="50%"><img src="assets/c-soev.png" alt="SOEV"></td>
+</tr>
+<tr>
+<td><img src="assets/c-tgen.png" alt="T-Generator"></td>
+<td><img src="assets/c-tacto.png" alt="TACTO"></td>
 </tr>
 </table>
 

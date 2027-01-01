@@ -47,12 +47,16 @@ I build tools that measure things and then act on what they measure: defenses th
 </tr>
 </table>
 
-### Animation & apps
+### Animation, games & apps
 
 <table>
 <tr>
 <td width="50%"><img src="assets/en-aniclo.png" alt="ANICLO"></td>
-<td width="50%"><img src="assets/en-tacto.png" alt="TACTO"></td>
+<td width="50%"><img src="assets/en-soev.png" alt="SOEV"></td>
+</tr>
+<tr>
+<td><img src="assets/en-tgen.png" alt="T-Generator"></td>
+<td><img src="assets/en-tacto.png" alt="TACTO"></td>
 </tr>
 </table>
 
