@@ -1,4 +1,4 @@
-<img src="assets/banner-soev.gif" alt="Escenas reales de mis proyectos: SATOR en vivo, ANICLO, una partida de T-Generator, la tejedora TRAM v5, TACTO, SOEV y DEDALUS" width="100%">
+<img src="assets/banner-soev.gif" alt="Escenas reales de mis proyectos: la tejedora TRAM v5 renderizada desde su CAD, SATOR en vivo, una partida de T-Generator, las terminales de HTER, DEDALUS, ANICLO, TACTO y SOEV" width="100%">
 
 <h3 align="center">Samuel Fonseca · Bogotá, Colombia</h3>
 
