@@ -67,7 +67,7 @@
 ## Ahora mismo
 
 <!-- ACTIVIDAD:INICIO -->
-<img src="assets/actividad.svg" width="100%" alt="227 commits en 5 proyectos en los últimos 30 días">
+<img src="assets/actividad.svg" width="100%" alt="232 commits en 7 proyectos en los últimos 30 días">
 
 <sub>Se actualiza solo cada mañana e incluye repos privados: se ve cuánto, no qué.</sub>
 <!-- ACTIVIDAD:FIN -->
