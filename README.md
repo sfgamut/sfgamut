@@ -1,4 +1,4 @@
-<img src="assets/banner-soev.gif" alt="Real scenes from my projects: SATOR live, ANICLO, SOEV, the TRAMA machine and the DEDALUS panel" width="100%">
+<img src="assets/banner-soev.gif" alt="Real scenes from my projects: SATOR live, ANICLO, T-Generator gameplay, the TRAM v5 knitting machine, TACTO, SOEV and DEDALUS" width="100%">
 
 <h3 align="center">Samuel Fonseca · Bogotá, Colombia</h3>
 
