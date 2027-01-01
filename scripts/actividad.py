@@ -106,7 +106,7 @@ def reescribir(readme: str, contenido: str) -> str:
     return patron.sub(lambda _: f"{INICIO}\n{contenido}\n{FIN}", readme)
 
 
-BANNERS = ["ojo", "choque", "impacto"]
+BANNERS = ["sator", "aniclo", "soev"]
 
 
 def rotar_banner(readme: str, hoy: dt.date) -> str:
